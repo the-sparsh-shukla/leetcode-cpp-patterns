@@ -4,6 +4,8 @@ A structured collection of interview-focused LeetCode solutions in modern C++17.
 Every solution is self-contained and follows the class/method signature expected by
 LeetCode.
 
+24 problems so far, organised by `arrays/` and `strings/` (see the pattern map below).
+
 ## Repository structure
 
 ```text
@@ -51,6 +53,25 @@ strings/
 | 011 | [Palindrome Partitioning](strings/011_palindrome_partitioning.cpp) | Backtracking |
 | 012 | [Implement strStr](strings/012_implement_strstr.cpp) | KMP |
 
+## Pattern coverage so far
+
+| Pattern | Where it appears |
+|---|---|
+| Hash maps / sets / frequency counting | Arrays 001, 003, 011, 012 · Strings 001, 004, 005, 008 |
+| Two pointers | Arrays 006, 007, 008 · Strings 002, 006 (expand around center) |
+| Sliding window | Strings 004, 008 |
+| Prefix sums / products | Arrays 004, 012 |
+| Binary search | Arrays 009, 010 |
+| Stack | Strings 007 |
+| Dynamic programming | Strings 010 · Arrays 005 (Kadane's, as a running-scan DP) |
+| Backtracking | Strings 011 |
+| String matching (KMP) | Strings 012 |
+| One-pass min/max scans | Arrays 002, 005 |
+
+Not covered yet: linked lists, trees, graphs (BFS/DFS), heaps, tries, intervals,
+monotonic stacks, bit tricks and binary-search-on-answer. Those folders will be
+added as the collection grows beyond arrays and strings.
+
 ## How to use
 
 1. Pick a problem from the tables above.
@@ -77,4 +98,3 @@ solutions target **C++17** and use only the standard library.
 
 The solutions are provided for learning and interview preparation. Problem
 statements are summarized, not reproduced verbatim.
-# leetcode-cpp-patterns
